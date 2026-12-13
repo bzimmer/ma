@@ -15,5 +15,5 @@ jobs:
   release:
     uses: bzimmer/actions/.github/workflows/release.yaml@main
     with:
-      publishDocker: true
+      publishDocker: false
     secrets: inherit

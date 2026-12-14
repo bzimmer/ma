@@ -17,7 +17,6 @@ import (
 	"github.com/urfave/cli/v2"
 	"golang.org/x/text/language"
 
-	"github.com/bzimmer/httpwares"
 	"github.com/bzimmer/manual"
 	"github.com/bzimmer/smugmug"
 
@@ -137,7 +136,7 @@ func app() *cli.App {
 
 			grab := &http.Client{}
 			if c.Bool("trace") {
-				grab.Transport = &httpwares.VerboseTransport{}
+				grab.Transport = &smugmug.VerboseTransport{}
 			}
 
 			c.App.Metadata = map[string]any{
